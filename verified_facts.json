@@ -1,0 +1,223 @@
+{
+  "materials": {
+    "graphite": {
+      "d002_spacing_nm": 0.3354,
+      "theoretical_capacity_mAh_g": 372,
+      "typical_practical_capacity_mAh_g": "340-360",
+      "BET_surface_area_m2_g_natural": "2-10",
+      "BET_surface_area_m2_g_synthetic": "1-5",
+      "density_g_cm3": 2.26,
+      "first_cycle_loss_percent": "5-10"
+    },
+    "NMC811": {
+      "theoretical_capacity_mAh_g": 200,
+      "practical_capacity_mAh_g": "190-200",
+      "voltage_vs_Li_V": "3.6-4.3",
+      "density_g_cm3": 4.8,
+      "first_cycle_loss_percent": "10-15"
+    },
+    "NMC622": {
+      "theoretical_capacity_mAh_g": 180,
+      "practical_capacity_mAh_g": "165-175",
+      "voltage_vs_Li_V": "3.6-4.2",
+      "density_g_cm3": 4.7
+    },
+    "NMC532": {
+      "practical_capacity_mAh_g": "155-165",
+      "voltage_vs_Li_V": "3.6-4.2"
+    },
+    "LFP": {
+      "theoretical_capacity_mAh_g": 170,
+      "practical_capacity_mAh_g": "155-165",
+      "voltage_vs_Li_V": 3.45,
+      "density_g_cm3": 3.6,
+      "thermal_stability_onset_C": 270
+    },
+    "LCO": {
+      "theoretical_capacity_mAh_g": 274,
+      "practical_capacity_mAh_g": "140-165",
+      "voltage_vs_Li_V": "3.9-4.2",
+      "density_g_cm3": 5.1,
+      "thermal_stability_onset_C": 150
+    },
+    "NCA": {
+      "practical_capacity_mAh_g": "190-200",
+      "voltage_vs_Li_V": "3.6-4.3",
+      "density_g_cm3": 4.7
+    },
+    "silicon": {
+      "theoretical_capacity_mAh_g": 3579,
+      "volume_expansion_percent": 300,
+      "density_g_cm3": 2.33,
+      "lithiated_phase": "Li15Si4"
+    },
+    "SiOx": {
+      "theoretical_capacity_mAh_g": "1000-1500",
+      "volume_expansion_percent": "150-200"
+    },
+    "lithium_metal": {
+      "theoretical_capacity_mAh_g": 3862,
+      "density_g_cm3": 0.534,
+      "melting_point_C": 180.5
+    }
+  },
+  "electrolyte": {
+    "LiPF6": {
+      "typical_concentration_M": 1.0,
+      "decomposition_temp_C": 60,
+      "moisture_sensitivity_ppm_max": 20,
+      "ionic_conductivity_mS_cm_at_25C": "10-11"
+    },
+    "EC": {
+      "dielectric_constant": 90,
+      "viscosity_cP_at_40C": 1.9,
+      "melting_point_C": 36.4,
+      "boiling_point_C": 248
+    },
+    "DMC": {
+      "dielectric_constant": 3.1,
+      "viscosity_cP_at_25C": 0.59,
+      "boiling_point_C": 90
+    },
+    "EMC": {
+      "dielectric_constant": 2.9,
+      "viscosity_cP_at_25C": 0.65,
+      "boiling_point_C": 108
+    },
+    "typical_1M_LiPF6_EC_DMC": {
+      "ionic_conductivity_mS_cm_25C": 10.7,
+      "electrochemical_window_V": "1.3-4.5"
+    }
+  },
+  "separator": {
+    "PE_monolayer": {
+      "thickness_um": "12-16",
+      "Gurley_s_per_100cc": "200-400",
+      "puncture_strength_gf": "300-600",
+      "shutdown_temp_C": 130,
+      "meltdown_temp_C": 150
+    },
+    "PP_monolayer": {
+      "thickness_um": "20-25",
+      "shutdown_temp_C": 165,
+      "meltdown_temp_C": 170
+    },
+    "trilayer_PP_PE_PP": {
+      "thickness_um": "20-25",
+      "shutdown_temp_C": 130,
+      "meltdown_temp_C": 165
+    },
+    "ceramic_coated": {
+      "Al2O3_coating_thickness_um": "2-4",
+      "thermal_stability_improvement_C": 30
+    }
+  },
+  "current_collectors": {
+    "aluminum_cathode": {
+      "typical_thickness_um": "12-20",
+      "alloy": "1100 or 1235",
+      "tensile_strength_MPa": "70-100"
+    },
+    "copper_anode": {
+      "typical_thickness_um": "6-12",
+      "purity_percent": 99.9,
+      "tensile_strength_MPa": "200-350"
+    }
+  },
+  "binders": {
+    "PVDF": {
+      "typical_MW_g_mol": "300000-1000000",
+      "NMP_solubility": "good",
+      "electrochemical_window_V": "0-5",
+      "content_in_cathode_wt_percent": "2-5"
+    },
+    "CMC": {
+      "typical_content_wt_percent": "1-2",
+      "water_solubility": "yes",
+      "pH_effect": "alkaline"
+    },
+    "SBR": {
+      "typical_content_wt_percent": "1-3",
+      "used_with": "CMC"
+    }
+  },
+  "process_parameters": {
+    "dry_room_dew_point_C": -40,
+    "NMP_boiling_point_C": 202,
+    "NMP_GWL_ppm_exposure_limit": 10,
+    "electrode_drying_typical_temp_C": "80-130",
+    "calendering_typical_line_load_kN_m": "10-100",
+    "typical_electrode_porosity_percent": "25-40",
+    "typical_tortuosity_factor": "2-5",
+    "dry_room_typical_moisture_ppm": "<100",
+    "typical_coating_speed_m_min": "30-60",
+    "typical_NMP_recovery_efficiency_percent": ">95",
+    "formation_temperature_C": "25-45",
+    "aging_temperature_typical_C": "25-45",
+    "aging_duration_days": "7-30",
+    "self_discharge_rate_mV_per_month": "<3",
+    "electrolyte_fill_weight_accuracy_percent": 0.5,
+    "helium_leak_rate_max_mbar_l_s": "1e-7",
+    "vacuum_dew_point_cell_assembly_C": -50,
+    "formation_CE_typical_percent": "90-95",
+    "NMP_moisture_limit_ppm": 50
+  },
+  "electrochemical_constants": {
+    "Faraday_constant_C_mol": 96485,
+    "gas_constant_J_mol_K": 8.314,
+    "graphite_ds_m2_s_at_25C": "1e-14 to 1e-13",
+    "NMC_ds_m2_s_at_25C": "1e-15 to 1e-14",
+    "LFP_ds_m2_s_at_25C": "1e-18 to 1e-15",
+    "typical_exchange_current_density_mA_cm2": "0.1-10",
+    "Li_transfer_coefficient_alpha": 0.5,
+    "Li_transference_number_in_EC_DMC": "0.26-0.4",
+    "typical_SEI_thickness_nm": "5-30",
+    "NMC_lattice_param_a_A": 2.87,
+    "graphite_lattice_param_c_A": 6.71,
+    "LFP_olivine_space_group": "Pnma",
+    "NMC_layered_space_group": "R-3m",
+    "typical_cell_DCIR_at_SOC50_mohm": "1-5",
+    "typical_EIS_charge_transfer_resistance_ohm_cm2": "5-50"
+  },
+  "cell_formats": {
+    "cylindrical_18650": {
+      "diameter_mm": 18.6,
+      "height_mm": 65.2,
+      "typical_capacity_Ah": "2.5-3.5",
+      "typical_energy_density_Wh_kg": "200-250"
+    },
+    "cylindrical_21700": {
+      "diameter_mm": 21.4,
+      "height_mm": 70.2,
+      "typical_capacity_Ah": "4.5-5.5",
+      "typical_energy_density_Wh_kg": "230-270"
+    },
+    "cylindrical_4680": {
+      "diameter_mm": 46,
+      "height_mm": 80,
+      "typical_capacity_Ah": "20-25"
+    },
+    "pouch": {
+      "typical_energy_density_Wh_kg": "250-300"
+    },
+    "prismatic": {
+      "typical_energy_density_Wh_kg": "200-280"
+    }
+  },
+  "safety_parameters": {
+    "thermal_runaway_onset_NMC_C": "150-200",
+    "thermal_runaway_onset_LFP_C": "250-300",
+    "thermal_runaway_onset_LCO_C": "150-180",
+    "UN_38_3_altitude_simulation_m": 15200,
+    "EUCAR_hazard_level_descriptions": {
+      "0": "No effect",
+      "1": "Passive protection activated",
+      "2": "Defect/Damage",
+      "3": "Leakage, mass change <50%",
+      "4": "Venting",
+      "5": "Fire or flame",
+      "6": "Rupture",
+      "7": "Explosion"
+    }
+  }
+}
